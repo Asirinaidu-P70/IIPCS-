@@ -1,0 +1,10 @@
+web/
+tests/
+.pytest_cache/
+__pycache__/
+.streamlit/
+.env
+.env.*
+*.md
+app.py
+visualizations.py

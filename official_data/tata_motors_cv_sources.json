@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "entity": "Tata Motors Limited (Commercial Vehicles)",
+    "corporate_context": "Demerged Commercial Vehicles entity renamed from TML Commercial Vehicles Limited to Tata Motors Limited on October 29, 2025; listed on BSE and NSE on November 12, 2025.",
+    "data_classification": "Verified Public Company & Plant-Level Disclosures (Not Synthetic Machine Telemetry)",
+    "synthetic_data_policy": "No missing operational or machine-level readings are manufactured. All metrics preserve exact reported periods, units, segments, URLs, and page citations."
+  },
+  "official_sources": [
+    {
+      "source_id": "TML-IAR-FY26",
+      "title": "Tata Motors Limited — 2nd Integrated Annual Report 2025-26",
+      "period_covered": "FY26 (April 1, 2025 – March 31, 2026); comparative FY25 (12M or 9M Q2–Q4 per incorporation timeline)",
+      "url": "https://cv.tatamotors.com/assets/cv/files/AnnualReportFY26.pdf",
+      "portal_url": "https://cv.tatamotors.com/annual-reports",
+      "key_pages": "Report p.3, p.7-9, p.15, p.28, p.59, p.63-64, p.95, p.121-123, p.177, p.190-198, p.213-216"
+    },
+    {
+      "source_id": "TML-BRSR-KPMG-FY26",
+      "title": "KPMG Independent Reasonable Assurance Report on BRSR Core Indicators (FY26)",
+      "period_covered": "FY26 (dated May 13, 2026)",
+      "url": "https://cv.tatamotors.com/assets/cv/files/2026-06/TML_BRSR_Assurance%20Report_KPMG_Reasonable%20Assurance_FY26_13-05-26.pdf?VersionId=Alr4Xxd_3koLFdwzwd7icj_YvpenZ_7a",
+      "portal_url": "https://cv.tatamotors.com/annual-reports",
+      "key_pages": "Page 6 (Appendix 1 — BRSR Core attributes)"
+    },
+    {
+      "source_id": "TML-CORP-PRES-2026",
+      "title": "Tata Motors Limited — Corporate Presentation 2026",
+      "period_covered": "FY23 – FY26 (Standalone including Joint Operations Tata Cummins) & Project Aalingana FY26",
+      "url": "https://cv.tatamotors.com/assets/cv/files/2026-07/TML%20Corporate%20Presentation%202026.pdf",
+      "portal_url": "https://cv.tatamotors.com/investors",
+      "key_pages": "Slides 4, 6, 8, 14, 15"
+    },
+    {
+      "source_id": "TML-Q2-FY27-PRES",
+      "title": "Tata Motors Limited — Q2 FY27 Investor Presentation",
+      "period_covered": "Q2 FY26, Q1 FY27, Q2 FY27, H1 FY26, H1 FY27",
+      "url": "https://cv.tatamotors.com/assets/cv/files/2026-10/Tata%20Motors%20Ltd%20Q2%20FY27%20Investor%20Presentation.pdf",
+      "portal_url": "https://cv.tatamotors.com/investors",
+      "key_pages": "Slides 5, 7, 14, 20, 21"
+    }
+  ],
+  "historical_series": {
+    "standalone_jo_financials_fy23_fy26": {
+      "segment": "Standalone including Joint Operations Tata Cummins (IndAS)",
+      "source_id": "TML-CORP-PRES-2026",
+      "report_page": "Slide 6",
+      "source_url": "https://cv.tatamotors.com/assets/cv/files/2026-07/TML%20Corporate%20Presentation%202026.pdf",
+      "notes": "FY25 numbers restated taking account for demerger-related entries; values reported in INR K Cr (converted to INR Crore below).",
+      "rows": [
+        {"period": "FY23", "revenue_inr_cr": 66000, "ebitda_inr_cr": 5100, "ebitda_margin_pct": 7.8, "pbt_bei_inr_cr": 1500, "ebit_margin_pct": 5.1, "fcf_inr_cr": 3100, "auto_roce_pct": 8.0},
+        {"period": "FY24", "revenue_inr_cr": 73000, "ebitda_inr_cr": 8100, "ebitda_margin_pct": 11.0, "pbt_bei_inr_cr": 5000, "ebit_margin_pct": 8.3, "fcf_inr_cr": 6000, "auto_roce_pct": 14.0},
+        {"period": "FY25", "revenue_inr_cr": 69000, "ebitda_inr_cr": 8400, "ebitda_margin_pct": 12.0, "pbt_bei_inr_cr": 6000, "ebit_margin_pct": 9.2, "fcf_inr_cr": 7000, "auto_roce_pct": 61.0},
+        {"period": "FY26", "revenue_inr_cr": 77000, "ebitda_inr_cr": 10200, "ebitda_margin_pct": 13.2, "pbt_bei_inr_cr": 8700, "ebit_margin_pct": 11.0, "fcf_inr_cr": 9200, "auto_roce_pct": 72.0}
+      ]
+    },
+    "cv_segment_volumes_fy25_fy26": {
+      "segment": "Consolidated Commercial Vehicles (Total Vehicle Sales)",
+      "source_id": "TML-IAR-FY26",
+      "report_page": "Report p.213 (PDF p.215)",
+      "source_url": "https://cv.tatamotors.com/assets/cv/files/AnnualReportFY26.pdf",
+      "rows": [
+        {"segment_category": "Heavy Commercial Vehicles (HCV)", "fy25_units": 113406, "fy26_units": 128292, "fy26_share_pct": 29.5},
+        {"segment_category": "Intermediate & Light Medium CV (ILMCV)", "fy25_units": 71620, "fy26_units": 86224, "fy26_share_pct": 19.8},
+        {"segment_category": "SCV & Pick Up", "fy25_units": 144283, "fy26_units": 159398, "fy26_share_pct": 36.6},
+        {"segment_category": "CV Passenger Vehicles", "fy25_units": 55395, "fy26_units": 61313, "fy26_share_pct": 14.1}
+      ]
+    },
+    "quarterly_wholesales_q2_fy27": {
+      "segment": "Standalone including Joint Operations Tata Cummins (Units)",
+      "source_id": "TML-Q2-FY27-PRES",
+      "report_page": "Slide 5 & Slide 14",
+      "source_url": "https://cv.tatamotors.com/assets/cv/files/2026-10/Tata%20Motors%20Ltd%20Q2%20FY27%20Investor%20Presentation.pdf",
+      "rows": [
+        {"period": "Q2 FY26", "total_wholesales": 95000, "hcv": 24000, "ilmcv": 16800, "scv_pu": 34700, "cv_passenger": 11800, "international_business": 7600},
+        {"period": "Q1 FY27", "total_wholesales": 108700, "hcv": 26400, "ilmcv": 17100, "scv_pu": 38300, "cv_passenger": 18700, "international_business": 8100},
+        {"period": "Q2 FY27", "total_wholesales": 135100, "hcv": 33800, "ilmcv": 20800, "scv_pu": 44000, "cv_passenger": 15400, "international_business": 21100}
+      ]
+    }
+  }
+}
